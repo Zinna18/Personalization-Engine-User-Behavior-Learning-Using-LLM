@@ -1,0 +1,500 @@
+{"text": "create task prepare presentation", "entities": {"task": "prepare presentation"}}
+{"text": "what meetings do i have tomorrow", "entities": {"date": "tomorrow"}}
+{"text": "what meetings do i have today", "entities": {"date": "today"}}
+{"text": "good morning", "entities": {}}
+{"text": "add task prepare presentation", "entities": {"task": "prepare presentation"}}
+{"text": "do i have meetings tuesday", "entities": {"date": "tuesday"}}
+{"text": "remind me to finish project tuesday", "entities": {"date": "tuesday", "task": "finish project"}}
+{"text": "hello", "entities": {}}
+{"text": "set meeting with mike tuesday at 4pm", "entities": {"person": "mike", "date": "tuesday", "time": "4pm"}}
+{"text": "please remind me to pay electricity bill monday", "entities": {"date": "monday", "task": "pay electricity bill"}}
+{"text": "add task call mom", "entities": {"task": "call mom"}}
+{"text": "do i have meetings tomorrow", "entities": {"date": "tomorrow"}}
+{"text": "create task pay electricity bill", "entities": {"task": "pay electricity bill"}}
+{"text": "schedule meeting with alex tuesday at 2pm", "entities": {"person": "alex", "date": "tuesday", "time": "2pm"}}
+{"text": "set a reminder to send report tomorrow", "entities": {"date": "tomorrow", "task": "send report"}}
+{"text": "book a meeting with emma tomorrow 4pm", "entities": {"person": "emma", "date": "tomorrow", "time": "4pm"}}
+{"text": "what meetings do i have today", "entities": {"date": "today"}}
+{"text": "set meeting with john monday at 2pm", "entities": {"person": "john", "date": "monday", "time": "2pm"}}
+{"text": "please remind me to call mom next week", "entities": {"date": "next week", "task": "call mom"}}
+{"text": "set meeting with mike next week at 11am", "entities": {"person": "mike", "date": "next week", "time": "11am"}}
+{"text": "remove the meeting scheduled tuesday", "entities": {"date": "tuesday"}}
+{"text": "remind me today to prepare presentation", "entities": {"date": "today", "task": "prepare presentation"}}
+{"text": "create task finish project", "entities": {"task": "finish project"}}
+{"text": "add task call mom", "entities": {"task": "call mom"}}
+{"text": "create task send report", "entities": {"task": "send report"}}
+{"text": "create task prepare presentation", "entities": {"task": "prepare presentation"}}
+{"text": "remind me tuesday to call mom", "entities": {"date": "tuesday", "task": "call mom"}}
+{"text": "good morning", "entities": {}}
+{"text": "book a meeting with sarah tuesday 2pm", "entities": {"person": "sarah", "date": "tuesday", "time": "2pm"}}
+{"text": "arrange meeting with alex next week 6pm", "entities": {"person": "alex", "date": "next week", "time": "6pm"}}
+{"text": "hi", "entities": {}}
+{"text": "show my schedule today", "entities": {"date": "today"}}
+{"text": "show my schedule tomorrow", "entities": {"date": "tomorrow"}}
+{"text": "set meeting with mike next week at 4pm", "entities": {"person": "mike", "date": "next week", "time": "4pm"}}
+{"text": "hey assistant", "entities": {}}
+{"text": "hello", "entities": {}}
+{"text": "cancel appointment with alex today", "entities": {"person": "alex", "date": "today"}}
+{"text": "cancel appointment with mike next week", "entities": {"person": "mike", "date": "next week"}}
+{"text": "remind me tuesday to call mom", "entities": {"date": "tuesday", "task": "call mom"}}
+{"text": "create task call mom", "entities": {"task": "call mom"}}
+{"text": "hi", "entities": {}}
+{"text": "show my schedule tomorrow", "entities": {"date": "tomorrow"}}
+{"text": "put pay electricity bill in my task list", "entities": {"task": "pay electricity bill"}}
+{"text": "hi", "entities": {}}
+{"text": "show my schedule tuesday", "entities": {"date": "tuesday"}}
+{"text": "hello", "entities": {}}
+{"text": "create task pay electricity bill", "entities": {"task": "pay electricity bill"}}
+{"text": "hi", "entities": {}}
+{"text": "cancel appointment with john tomorrow", "entities": {"person": "john", "date": "tomorrow"}}
+{"text": "remind me today to pay electricity bill", "entities": {"date": "today", "task": "pay electricity bill"}}
+{"text": "what meetings do i have tomorrow", "entities": {"date": "tomorrow"}}
+{"text": "hello", "entities": {}}
+{"text": "remove the meeting scheduled tuesday", "entities": {"date": "tuesday"}}
+{"text": "what meetings do i have next week", "entities": {"date": "next week"}}
+{"text": "remind me tomorrow to finish project", "entities": {"date": "tomorrow", "task": "finish project"}}
+{"text": "set meeting with david next week at 2pm", "entities": {"person": "david", "date": "next week", "time": "2pm"}}
+{"text": "hello", "entities": {}}
+{"text": "schedule meeting with david today at 2pm", "entities": {"person": "david", "date": "today", "time": "2pm"}}
+{"text": "do i have meetings today", "entities": {"date": "today"}}
+{"text": "cancel my meeting monday", "entities": {"date": "monday"}}
+{"text": "cancel my meeting tuesday", "entities": {"date": "tuesday"}}
+{"text": "set meeting with mike monday at 2pm", "entities": {"person": "mike", "date": "monday", "time": "2pm"}}
+{"text": "add to my todo send report", "entities": {"task": "send report"}}
+{"text": "remind me next week to buy groceries", "entities": {"date": "next week", "task": "buy groceries"}}
+{"text": "remind me today to finish project", "entities": {"date": "today", "task": "finish project"}}
+{"text": "schedule meeting with alex today at 2pm", "entities": {"person": "alex", "date": "today", "time": "2pm"}}
+{"text": "add task buy groceries", "entities": {"task": "buy groceries"}}
+{"text": "show my schedule monday", "entities": {"date": "monday"}}
+{"text": "delete my meeting with emma tuesday", "entities": {"person": "emma", "date": "tuesday"}}
+{"text": "remind me today to pay electricity bill", "entities": {"date": "today", "task": "pay electricity bill"}}
+{"text": "schedule meeting with alex today at 9am", "entities": {"person": "alex", "date": "today", "time": "9am"}}
+{"text": "add task buy groceries", "entities": {"task": "buy groceries"}}
+{"text": "do i have meetings today", "entities": {"date": "today"}}
+{"text": "do i have meetings tomorrow", "entities": {"date": "tomorrow"}}
+{"text": "remind me tuesday to send report", "entities": {"date": "tuesday", "task": "send report"}}
+{"text": "cancel appointment with alex tomorrow", "entities": {"person": "alex", "date": "tomorrow"}}
+{"text": "schedule meeting with john monday at 11am", "entities": {"person": "john", "date": "monday", "time": "11am"}}
+{"text": "cancel appointment with mike monday", "entities": {"person": "mike", "date": "monday"}}
+{"text": "arrange meeting with mike monday 9am", "entities": {"person": "mike", "date": "monday", "time": "9am"}}
+{"text": "hello", "entities": {}}
+{"text": "remove the meeting scheduled monday", "entities": {"date": "monday"}}
+{"text": "arrange meeting with john today 9am", "entities": {"person": "john", "date": "today", "time": "9am"}}
+{"text": "cancel my meeting tuesday", "entities": {"date": "tuesday"}}
+{"text": "delete my meeting with sarah tuesday", "entities": {"person": "sarah", "date": "tuesday"}}
+{"text": "add to my todo finish project", "entities": {"task": "finish project"}}
+{"text": "arrange meeting with alex tomorrow 4pm", "entities": {"person": "alex", "date": "tomorrow", "time": "4pm"}}
+{"text": "what meetings do i have tomorrow", "entities": {"date": "tomorrow"}}
+{"text": "do i have meetings tuesday", "entities": {"date": "tuesday"}}
+{"text": "add task prepare presentation", "entities": {"task": "prepare presentation"}}
+{"text": "schedule meeting with mike today at 9am", "entities": {"person": "mike", "date": "today", "time": "9am"}}
+{"text": "remove the meeting scheduled tuesday", "entities": {"date": "tuesday"}}
+{"text": "what meetings do i have next week", "entities": {"date": "next week"}}
+{"text": "hello", "entities": {}}
+{"text": "remove the meeting scheduled next week", "entities": {"date": "next week"}}
+{"text": "hi", "entities": {}}
+{"text": "good morning", "entities": {}}
+{"text": "add to my todo pay electricity bill", "entities": {"task": "pay electricity bill"}}
+{"text": "remind me to finish project tuesday", "entities": {"date": "tuesday", "task": "finish project"}}
+{"text": "cancel my meeting tomorrow", "entities": {"date": "tomorrow"}}
+{"text": "hey assistant", "entities": {}}
+{"text": "do i have meetings today", "entities": {"date": "today"}}
+{"text": "set meeting with mike today at 11am", "entities": {"person": "mike", "date": "today", "time": "11am"}}
+{"text": "list events today", "entities": {"date": "today"}}
+{"text": "remove the meeting scheduled tomorrow", "entities": {"date": "tomorrow"}}
+{"text": "list events next week", "entities": {"date": "next week"}}
+{"text": "please remind me to send report tuesday", "entities": {"date": "tuesday", "task": "send report"}}
+{"text": "book a meeting with sarah next week 9am", "entities": {"person": "sarah", "date": "next week", "time": "9am"}}
+{"text": "remind me next week to pay electricity bill", "entities": {"date": "next week", "task": "pay electricity bill"}}
+{"text": "remove the meeting scheduled tomorrow", "entities": {"date": "tomorrow"}}
+{"text": "cancel appointment with mike tuesday", "entities": {"person": "mike", "date": "tuesday"}}
+{"text": "hi", "entities": {}}
+{"text": "what meetings do i have tomorrow", "entities": {"date": "tomorrow"}}
+{"text": "list events monday", "entities": {"date": "monday"}}
+{"text": "remove the meeting scheduled monday", "entities": {"date": "monday"}}
+{"text": "cancel my meeting tomorrow", "entities": {"date": "tomorrow"}}
+{"text": "hi", "entities": {}}
+{"text": "add task buy groceries", "entities": {"task": "buy groceries"}}
+{"text": "add task send report", "entities": {"task": "send report"}}
+{"text": "remove the meeting scheduled tomorrow", "entities": {"date": "tomorrow"}}
+{"text": "hi", "entities": {}}
+{"text": "set meeting with david tomorrow at 4pm", "entities": {"person": "david", "date": "tomorrow", "time": "4pm"}}
+{"text": "remind me to pay electricity bill tuesday", "entities": {"date": "tuesday", "task": "pay electricity bill"}}
+{"text": "put buy groceries in my task list", "entities": {"task": "buy groceries"}}
+{"text": "arrange meeting with john tomorrow 11am", "entities": {"person": "john", "date": "tomorrow", "time": "11am"}}
+{"text": "show my schedule next week", "entities": {"date": "next week"}}
+{"text": "add to my todo pay electricity bill", "entities": {"task": "pay electricity bill"}}
+{"text": "hello", "entities": {}}
+{"text": "remind me to pay electricity bill monday", "entities": {"date": "monday", "task": "pay electricity bill"}}
+{"text": "set a reminder to pay electricity bill today", "entities": {"date": "today", "task": "pay electricity bill"}}
+{"text": "put buy groceries in my task list", "entities": {"task": "buy groceries"}}
+{"text": "do i have meetings monday", "entities": {"date": "monday"}}
+{"text": "cancel appointment with mike today", "entities": {"person": "mike", "date": "today"}}
+{"text": "do i have meetings next week", "entities": {"date": "next week"}}
+{"text": "show my schedule next week", "entities": {"date": "next week"}}
+{"text": "create task finish project", "entities": {"task": "finish project"}}
+{"text": "arrange meeting with john today 2pm", "entities": {"person": "john", "date": "today", "time": "2pm"}}
+{"text": "set meeting with sarah monday at 2pm", "entities": {"person": "sarah", "date": "monday", "time": "2pm"}}
+{"text": "please remind me to buy groceries tomorrow", "entities": {"date": "tomorrow", "task": "buy groceries"}}
+{"text": "set a reminder to pay electricity bill tomorrow", "entities": {"date": "tomorrow", "task": "pay electricity bill"}}
+{"text": "set meeting with david tuesday at 2pm", "entities": {"person": "david", "date": "tuesday", "time": "2pm"}}
+{"text": "hey assistant", "entities": {}}
+{"text": "remind me today to finish project", "entities": {"date": "today", "task": "finish project"}}
+{"text": "create task pay electricity bill", "entities": {"task": "pay electricity bill"}}
+{"text": "what meetings do i have monday", "entities": {"date": "monday"}}
+{"text": "hello", "entities": {}}
+{"text": "remind me to pay electricity bill tomorrow", "entities": {"date": "tomorrow", "task": "pay electricity bill"}}
+{"text": "schedule meeting with david monday at 4pm", "entities": {"person": "david", "date": "monday", "time": "4pm"}}
+{"text": "set a reminder to buy groceries today", "entities": {"date": "today", "task": "buy groceries"}}
+{"text": "delete my meeting with mike today", "entities": {"person": "mike", "date": "today"}}
+{"text": "list events monday", "entities": {"date": "monday"}}
+{"text": "good morning", "entities": {}}
+{"text": "hi", "entities": {}}
+{"text": "remind me to pay electricity bill tomorrow", "entities": {"date": "tomorrow", "task": "pay electricity bill"}}
+{"text": "put pay electricity bill in my task list", "entities": {"task": "pay electricity bill"}}
+{"text": "remind me monday to send report", "entities": {"date": "monday", "task": "send report"}}
+{"text": "add task call mom", "entities": {"task": "call mom"}}
+{"text": "what meetings do i have tomorrow", "entities": {"date": "tomorrow"}}
+{"text": "do i have meetings next week", "entities": {"date": "next week"}}
+{"text": "show my schedule tomorrow", "entities": {"date": "tomorrow"}}
+{"text": "hi", "entities": {}}
+{"text": "good morning", "entities": {}}
+{"text": "hello", "entities": {}}
+{"text": "book a meeting with emma monday 9am", "entities": {"person": "emma", "date": "monday", "time": "9am"}}
+{"text": "hello", "entities": {}}
+{"text": "good morning", "entities": {}}
+{"text": "cancel my meeting next week", "entities": {"date": "next week"}}
+{"text": "hi", "entities": {}}
+{"text": "set a reminder to buy groceries monday", "entities": {"date": "monday", "task": "buy groceries"}}
+{"text": "create task call mom", "entities": {"task": "call mom"}}
+{"text": "schedule meeting with alex tomorrow at 4pm", "entities": {"person": "alex", "date": "tomorrow", "time": "4pm"}}
+{"text": "book a meeting with mike monday 9am", "entities": {"person": "mike", "date": "monday", "time": "9am"}}
+{"text": "what meetings do i have today", "entities": {"date": "today"}}
+{"text": "remind me tomorrow to pay electricity bill", "entities": {"date": "tomorrow", "task": "pay electricity bill"}}
+{"text": "cancel appointment with david tomorrow", "entities": {"person": "david", "date": "tomorrow"}}
+{"text": "hi", "entities": {}}
+{"text": "cancel my meeting tomorrow", "entities": {"date": "tomorrow"}}
+{"text": "hi", "entities": {}}
+{"text": "put finish project in my task list", "entities": {"task": "finish project"}}
+{"text": "hi", "entities": {}}
+{"text": "add to my todo prepare presentation", "entities": {"task": "prepare presentation"}}
+{"text": "schedule meeting with emma monday at 4pm", "entities": {"person": "emma", "date": "monday", "time": "4pm"}}
+{"text": "please remind me to finish project tomorrow", "entities": {"date": "tomorrow", "task": "finish project"}}
+{"text": "delete my meeting with mike tomorrow", "entities": {"person": "mike", "date": "tomorrow"}}
+{"text": "good morning", "entities": {}}
+{"text": "cancel appointment with david tuesday", "entities": {"person": "david", "date": "tuesday"}}
+{"text": "add to my todo send report", "entities": {"task": "send report"}}
+{"text": "what meetings do i have monday", "entities": {"date": "monday"}}
+{"text": "please remind me to prepare presentation tomorrow", "entities": {"date": "tomorrow", "task": "prepare presentation"}}
+{"text": "set meeting with sarah tomorrow at 2pm", "entities": {"person": "sarah", "date": "tomorrow", "time": "2pm"}}
+{"text": "set a reminder to buy groceries monday", "entities": {"date": "monday", "task": "buy groceries"}}
+{"text": "hey assistant", "entities": {}}
+{"text": "hi", "entities": {}}
+{"text": "remind me tuesday to buy groceries", "entities": {"date": "tuesday", "task": "buy groceries"}}
+{"text": "set meeting with alex today at 9am", "entities": {"person": "alex", "date": "today", "time": "9am"}}
+{"text": "create task finish project", "entities": {"task": "finish project"}}
+{"text": "set meeting with emma tuesday at 2pm", "entities": {"person": "emma", "date": "tuesday", "time": "2pm"}}
+{"text": "cancel appointment with john next week", "entities": {"person": "john", "date": "next week"}}
+{"text": "add to my todo call mom", "entities": {"task": "call mom"}}
+{"text": "hi", "entities": {}}
+{"text": "cancel appointment with john tomorrow", "entities": {"person": "john", "date": "tomorrow"}}
+{"text": "set meeting with sarah today at 4pm", "entities": {"person": "sarah", "date": "today", "time": "4pm"}}
+{"text": "please remind me to pay electricity bill monday", "entities": {"date": "monday", "task": "pay electricity bill"}}
+{"text": "create task pay electricity bill", "entities": {"task": "pay electricity bill"}}
+{"text": "set meeting with mike next week at 6pm", "entities": {"person": "mike", "date": "next week", "time": "6pm"}}
+{"text": "remove the meeting scheduled tomorrow", "entities": {"date": "tomorrow"}}
+{"text": "remind me to finish project tuesday", "entities": {"date": "tuesday", "task": "finish project"}}
+{"text": "remove the meeting scheduled today", "entities": {"date": "today"}}
+{"text": "show my schedule monday", "entities": {"date": "monday"}}
+{"text": "create task buy groceries", "entities": {"task": "buy groceries"}}
+{"text": "cancel my meeting today", "entities": {"date": "today"}}
+{"text": "please remind me to prepare presentation next week", "entities": {"date": "next week", "task": "prepare presentation"}}
+{"text": "book a meeting with sarah next week 4pm", "entities": {"person": "sarah", "date": "next week", "time": "4pm"}}
+{"text": "remind me next week to call mom", "entities": {"date": "next week", "task": "call mom"}}
+{"text": "delete my meeting with john monday", "entities": {"person": "john", "date": "monday"}}
+{"text": "cancel my meeting tuesday", "entities": {"date": "tuesday"}}
+{"text": "remind me to prepare presentation today", "entities": {"date": "today", "task": "prepare presentation"}}
+{"text": "what meetings do i have tomorrow", "entities": {"date": "tomorrow"}}
+{"text": "remind me to pay electricity bill monday", "entities": {"date": "monday", "task": "pay electricity bill"}}
+{"text": "cancel my meeting monday", "entities": {"date": "monday"}}
+{"text": "add task call mom", "entities": {"task": "call mom"}}
+{"text": "list events monday", "entities": {"date": "monday"}}
+{"text": "arrange meeting with mike monday 4pm", "entities": {"person": "mike", "date": "monday", "time": "4pm"}}
+{"text": "please remind me to prepare presentation tuesday", "entities": {"date": "tuesday", "task": "prepare presentation"}}
+{"text": "do i have meetings next week", "entities": {"date": "next week"}}
+{"text": "set meeting with sarah tomorrow at 11am", "entities": {"person": "sarah", "date": "tomorrow", "time": "11am"}}
+{"text": "cancel appointment with emma tuesday", "entities": {"person": "emma", "date": "tuesday"}}
+{"text": "good morning", "entities": {}}
+{"text": "remove the meeting scheduled tuesday", "entities": {"date": "tuesday"}}
+{"text": "create task prepare presentation", "entities": {"task": "prepare presentation"}}
+{"text": "list events next week", "entities": {"date": "next week"}}
+{"text": "create task prepare presentation", "entities": {"task": "prepare presentation"}}
+{"text": "hey assistant", "entities": {}}
+{"text": "do i have meetings today", "entities": {"date": "today"}}
+{"text": "show my schedule monday", "entities": {"date": "monday"}}
+{"text": "cancel my meeting monday", "entities": {"date": "monday"}}
+{"text": "add to my todo pay electricity bill", "entities": {"task": "pay electricity bill"}}
+{"text": "arrange meeting with emma tomorrow 9am", "entities": {"person": "emma", "date": "tomorrow", "time": "9am"}}
+{"text": "schedule meeting with mike next week at 6pm", "entities": {"person": "mike", "date": "next week", "time": "6pm"}}
+{"text": "hello", "entities": {}}
+{"text": "remind me today to prepare presentation", "entities": {"date": "today", "task": "prepare presentation"}}
+{"text": "list events tuesday", "entities": {"date": "tuesday"}}
+{"text": "do i have meetings tomorrow", "entities": {"date": "tomorrow"}}
+{"text": "put send report in my task list", "entities": {"task": "send report"}}
+{"text": "add to my todo call mom", "entities": {"task": "call mom"}}
+{"text": "hello", "entities": {}}
+{"text": "book a meeting with sarah tomorrow 2pm", "entities": {"person": "sarah", "date": "tomorrow", "time": "2pm"}}
+{"text": "add to my todo call mom", "entities": {"task": "call mom"}}
+{"text": "do i have meetings tuesday", "entities": {"date": "tuesday"}}
+{"text": "hello", "entities": {}}
+{"text": "arrange meeting with john monday 9am", "entities": {"person": "john", "date": "monday", "time": "9am"}}
+{"text": "hello", "entities": {}}
+{"text": "remind me to buy groceries tomorrow", "entities": {"date": "tomorrow", "task": "buy groceries"}}
+{"text": "arrange meeting with sarah tuesday 11am", "entities": {"person": "sarah", "date": "tuesday", "time": "11am"}}
+{"text": "show my schedule today", "entities": {"date": "today"}}
+{"text": "hi", "entities": {}}
+{"text": "remind me tomorrow to call mom", "entities": {"date": "tomorrow", "task": "call mom"}}
+{"text": "hi", "entities": {}}
+{"text": "add to my todo buy groceries", "entities": {"task": "buy groceries"}}
+{"text": "hello", "entities": {}}
+{"text": "hey assistant", "entities": {}}
+{"text": "please remind me to call mom tomorrow", "entities": {"date": "tomorrow", "task": "call mom"}}
+{"text": "delete my meeting with sarah tomorrow", "entities": {"person": "sarah", "date": "tomorrow"}}
+{"text": "add task buy groceries", "entities": {"task": "buy groceries"}}
+{"text": "good morning", "entities": {}}
+{"text": "please remind me to finish project today", "entities": {"date": "today", "task": "finish project"}}
+{"text": "put call mom in my task list", "entities": {"task": "call mom"}}
+{"text": "do i have meetings next week", "entities": {"date": "next week"}}
+{"text": "remove the meeting scheduled tuesday", "entities": {"date": "tuesday"}}
+{"text": "hey assistant", "entities": {}}
+{"text": "please remind me to call mom monday", "entities": {"date": "monday", "task": "call mom"}}
+{"text": "arrange meeting with david tuesday 4pm", "entities": {"person": "david", "date": "tuesday", "time": "4pm"}}
+{"text": "hi", "entities": {}}
+{"text": "arrange meeting with david tomorrow 9am", "entities": {"person": "david", "date": "tomorrow", "time": "9am"}}
+{"text": "remind me to buy groceries next week", "entities": {"date": "next week", "task": "buy groceries"}}
+{"text": "what meetings do i have tomorrow", "entities": {"date": "tomorrow"}}
+{"text": "delete my meeting with sarah tuesday", "entities": {"person": "sarah", "date": "tuesday"}}
+{"text": "book a meeting with mike tomorrow 2pm", "entities": {"person": "mike", "date": "tomorrow", "time": "2pm"}}
+{"text": "hello", "entities": {}}
+{"text": "put finish project in my task list", "entities": {"task": "finish project"}}
+{"text": "good morning", "entities": {}}
+{"text": "cancel appointment with david tuesday", "entities": {"person": "david", "date": "tuesday"}}
+{"text": "hi", "entities": {}}
+{"text": "cancel appointment with alex next week", "entities": {"person": "alex", "date": "next week"}}
+{"text": "remove the meeting scheduled today", "entities": {"date": "today"}}
+{"text": "book a meeting with david tuesday 6pm", "entities": {"person": "david", "date": "tuesday", "time": "6pm"}}
+{"text": "delete my meeting with emma next week", "entities": {"person": "emma", "date": "next week"}}
+{"text": "put pay electricity bill in my task list", "entities": {"task": "pay electricity bill"}}
+{"text": "create task finish project", "entities": {"task": "finish project"}}
+{"text": "cancel appointment with emma today", "entities": {"person": "emma", "date": "today"}}
+{"text": "show my schedule tomorrow", "entities": {"date": "tomorrow"}}
+{"text": "remind me next week to prepare presentation", "entities": {"date": "next week", "task": "prepare presentation"}}
+{"text": "add to my todo finish project", "entities": {"task": "finish project"}}
+{"text": "what meetings do i have monday", "entities": {"date": "monday"}}
+{"text": "cancel appointment with david today", "entities": {"person": "david", "date": "today"}}
+{"text": "what meetings do i have next week", "entities": {"date": "next week"}}
+{"text": "please remind me to finish project tuesday", "entities": {"date": "tuesday", "task": "finish project"}}
+{"text": "list events tuesday", "entities": {"date": "tuesday"}}
+{"text": "arrange meeting with sarah today 2pm", "entities": {"person": "sarah", "date": "today", "time": "2pm"}}
+{"text": "set meeting with emma monday at 11am", "entities": {"person": "emma", "date": "monday", "time": "11am"}}
+{"text": "set a reminder to buy groceries tuesday", "entities": {"date": "tuesday", "task": "buy groceries"}}
+{"text": "remind me next week to send report", "entities": {"date": "next week", "task": "send report"}}
+{"text": "remind me tomorrow to pay electricity bill", "entities": {"date": "tomorrow", "task": "pay electricity bill"}}
+{"text": "cancel appointment with john today", "entities": {"person": "john", "date": "today"}}
+{"text": "do i have meetings tuesday", "entities": {"date": "tuesday"}}
+{"text": "cancel appointment with sarah next week", "entities": {"person": "sarah", "date": "next week"}}
+{"text": "show my schedule tuesday", "entities": {"date": "tuesday"}}
+{"text": "set meeting with emma tomorrow at 9am", "entities": {"person": "emma", "date": "tomorrow", "time": "9am"}}
+{"text": "remove the meeting scheduled today", "entities": {"date": "today"}}
+{"text": "hi", "entities": {}}
+{"text": "remove the meeting scheduled today", "entities": {"date": "today"}}
+{"text": "cancel my meeting today", "entities": {"date": "today"}}
+{"text": "remind me to buy groceries tomorrow", "entities": {"date": "tomorrow", "task": "buy groceries"}}
+{"text": "create task call mom", "entities": {"task": "call mom"}}
+{"text": "list events next week", "entities": {"date": "next week"}}
+{"text": "show my schedule tuesday", "entities": {"date": "tuesday"}}
+{"text": "what meetings do i have tomorrow", "entities": {"date": "tomorrow"}}
+{"text": "remove the meeting scheduled today", "entities": {"date": "today"}}
+{"text": "remind me to finish project tomorrow", "entities": {"date": "tomorrow", "task": "finish project"}}
+{"text": "list events next week", "entities": {"date": "next week"}}
+{"text": "hello", "entities": {}}
+{"text": "delete my meeting with john today", "entities": {"person": "john", "date": "today"}}
+{"text": "remind me today to finish project", "entities": {"date": "today", "task": "finish project"}}
+{"text": "book a meeting with alex today 11am", "entities": {"person": "alex", "date": "today", "time": "11am"}}
+{"text": "add task buy groceries", "entities": {"task": "buy groceries"}}
+{"text": "hello", "entities": {}}
+{"text": "what meetings do i have tuesday", "entities": {"date": "tuesday"}}
+{"text": "remind me tomorrow to buy groceries", "entities": {"date": "tomorrow", "task": "buy groceries"}}
+{"text": "add task pay electricity bill", "entities": {"task": "pay electricity bill"}}
+{"text": "remind me tomorrow to call mom", "entities": {"date": "tomorrow", "task": "call mom"}}
+{"text": "set meeting with john tomorrow at 11am", "entities": {"person": "john", "date": "tomorrow", "time": "11am"}}
+{"text": "good morning", "entities": {}}
+{"text": "hi", "entities": {}}
+{"text": "good morning", "entities": {}}
+{"text": "arrange meeting with mike tuesday 4pm", "entities": {"person": "mike", "date": "tuesday", "time": "4pm"}}
+{"text": "what meetings do i have tuesday", "entities": {"date": "tuesday"}}
+{"text": "remind me to send report monday", "entities": {"date": "monday", "task": "send report"}}
+{"text": "add task send report", "entities": {"task": "send report"}}
+{"text": "cancel appointment with sarah tuesday", "entities": {"person": "sarah", "date": "tuesday"}}
+{"text": "remove the meeting scheduled monday", "entities": {"date": "monday"}}
+{"text": "create task pay electricity bill", "entities": {"task": "pay electricity bill"}}
+{"text": "arrange meeting with sarah tuesday 6pm", "entities": {"person": "sarah", "date": "tuesday", "time": "6pm"}}
+{"text": "add task pay electricity bill", "entities": {"task": "pay electricity bill"}}
+{"text": "list events today", "entities": {"date": "today"}}
+{"text": "hello", "entities": {}}
+{"text": "schedule meeting with david tomorrow at 2pm", "entities": {"person": "david", "date": "tomorrow", "time": "2pm"}}
+{"text": "cancel my meeting next week", "entities": {"date": "next week"}}
+{"text": "list events tuesday", "entities": {"date": "tuesday"}}
+{"text": "hey assistant", "entities": {}}
+{"text": "hello", "entities": {}}
+{"text": "remind me to send report today", "entities": {"date": "today", "task": "send report"}}
+{"text": "cancel my meeting monday", "entities": {"date": "monday"}}
+{"text": "cancel my meeting monday", "entities": {"date": "monday"}}
+{"text": "list events next week", "entities": {"date": "next week"}}
+{"text": "cancel my meeting next week", "entities": {"date": "next week"}}
+{"text": "set a reminder to call mom next week", "entities": {"date": "next week", "task": "call mom"}}
+{"text": "cancel my meeting next week", "entities": {"date": "next week"}}
+{"text": "delete my meeting with sarah tuesday", "entities": {"person": "sarah", "date": "tuesday"}}
+{"text": "hi", "entities": {}}
+{"text": "show my schedule monday", "entities": {"date": "monday"}}
+{"text": "do i have meetings tuesday", "entities": {"date": "tuesday"}}
+{"text": "add task prepare presentation", "entities": {"task": "prepare presentation"}}
+{"text": "do i have meetings monday", "entities": {"date": "monday"}}
+{"text": "create task send report", "entities": {"task": "send report"}}
+{"text": "hi", "entities": {}}
+{"text": "do i have meetings tuesday", "entities": {"date": "tuesday"}}
+{"text": "do i have meetings today", "entities": {"date": "today"}}
+{"text": "cancel my meeting today", "entities": {"date": "today"}}
+{"text": "hi", "entities": {}}
+{"text": "arrange meeting with emma monday 9am", "entities": {"person": "emma", "date": "monday", "time": "9am"}}
+{"text": "hello", "entities": {}}
+{"text": "set a reminder to send report today", "entities": {"date": "today", "task": "send report"}}
+{"text": "cancel appointment with alex tuesday", "entities": {"person": "alex", "date": "tuesday"}}
+{"text": "hey assistant", "entities": {}}
+{"text": "show my schedule tomorrow", "entities": {"date": "tomorrow"}}
+{"text": "hey assistant", "entities": {}}
+{"text": "show my schedule today", "entities": {"date": "today"}}
+{"text": "put pay electricity bill in my task list", "entities": {"task": "pay electricity bill"}}
+{"text": "hey assistant", "entities": {}}
+{"text": "create task call mom", "entities": {"task": "call mom"}}
+{"text": "put buy groceries in my task list", "entities": {"task": "buy groceries"}}
+{"text": "delete my meeting with mike tuesday", "entities": {"person": "mike", "date": "tuesday"}}
+{"text": "good morning", "entities": {}}
+{"text": "add task call mom", "entities": {"task": "call mom"}}
+{"text": "remind me to buy groceries monday", "entities": {"date": "monday", "task": "buy groceries"}}
+{"text": "set meeting with alex today at 11am", "entities": {"person": "alex", "date": "today", "time": "11am"}}
+{"text": "book a meeting with john tomorrow 2pm", "entities": {"person": "john", "date": "tomorrow", "time": "2pm"}}
+{"text": "hello", "entities": {}}
+{"text": "good morning", "entities": {}}
+{"text": "show my schedule monday", "entities": {"date": "monday"}}
+{"text": "hello", "entities": {}}
+{"text": "set a reminder to pay electricity bill monday", "entities": {"date": "monday", "task": "pay electricity bill"}}
+{"text": "put prepare presentation in my task list", "entities": {"task": "prepare presentation"}}
+{"text": "set meeting with emma tuesday at 4pm", "entities": {"person": "emma", "date": "tuesday", "time": "4pm"}}
+{"text": "arrange meeting with david monday 4pm", "entities": {"person": "david", "date": "monday", "time": "4pm"}}
+{"text": "set a reminder to send report monday", "entities": {"date": "monday", "task": "send report"}}
+{"text": "cancel my meeting tomorrow", "entities": {"date": "tomorrow"}}
+{"text": "delete my meeting with david today", "entities": {"person": "david", "date": "today"}}
+{"text": "hi", "entities": {}}
+{"text": "set meeting with david today at 2pm", "entities": {"person": "david", "date": "today", "time": "2pm"}}
+{"text": "please remind me to send report today", "entities": {"date": "today", "task": "send report"}}
+{"text": "schedule meeting with alex tomorrow at 4pm", "entities": {"person": "alex", "date": "tomorrow", "time": "4pm"}}
+{"text": "create task prepare presentation", "entities": {"task": "prepare presentation"}}
+{"text": "add to my todo finish project", "entities": {"task": "finish project"}}
+{"text": "remind me next week to prepare presentation", "entities": {"date": "next week", "task": "prepare presentation"}}
+{"text": "arrange meeting with emma tuesday 9am", "entities": {"person": "emma", "date": "tuesday", "time": "9am"}}
+{"text": "please remind me to send report tuesday", "entities": {"date": "tuesday", "task": "send report"}}
+{"text": "what meetings do i have tuesday", "entities": {"date": "tuesday"}}
+{"text": "create task send report", "entities": {"task": "send report"}}
+{"text": "set meeting with alex next week at 6pm", "entities": {"person": "alex", "date": "next week", "time": "6pm"}}
+{"text": "remove the meeting scheduled monday", "entities": {"date": "monday"}}
+{"text": "hello", "entities": {}}
+{"text": "please remind me to send report tomorrow", "entities": {"date": "tomorrow", "task": "send report"}}
+{"text": "remind me to prepare presentation today", "entities": {"date": "today", "task": "prepare presentation"}}
+{"text": "please remind me to call mom tuesday", "entities": {"date": "tuesday", "task": "call mom"}}
+{"text": "cancel appointment with john tomorrow", "entities": {"person": "john", "date": "tomorrow"}}
+{"text": "hello", "entities": {}}
+{"text": "list events monday", "entities": {"date": "monday"}}
+{"text": "good morning", "entities": {}}
+{"text": "arrange meeting with john today 4pm", "entities": {"person": "john", "date": "today", "time": "4pm"}}
+{"text": "create task prepare presentation", "entities": {"task": "prepare presentation"}}
+{"text": "remind me tuesday to buy groceries", "entities": {"date": "tuesday", "task": "buy groceries"}}
+{"text": "good morning", "entities": {}}
+{"text": "remind me tomorrow to pay electricity bill", "entities": {"date": "tomorrow", "task": "pay electricity bill"}}
+{"text": "add to my todo send report", "entities": {"task": "send report"}}
+{"text": "set a reminder to prepare presentation today", "entities": {"date": "today", "task": "prepare presentation"}}
+{"text": "hi", "entities": {}}
+{"text": "remove the meeting scheduled tuesday", "entities": {"date": "tuesday"}}
+{"text": "book a meeting with john tomorrow 4pm", "entities": {"person": "john", "date": "tomorrow", "time": "4pm"}}
+{"text": "book a meeting with mike tomorrow 9am", "entities": {"person": "mike", "date": "tomorrow", "time": "9am"}}
+{"text": "show my schedule tuesday", "entities": {"date": "tuesday"}}
+{"text": "hi", "entities": {}}
+{"text": "please remind me to prepare presentation next week", "entities": {"date": "next week", "task": "prepare presentation"}}
+{"text": "create task send report", "entities": {"task": "send report"}}
+{"text": "cancel my meeting monday", "entities": {"date": "monday"}}
+{"text": "schedule meeting with sarah tuesday at 4pm", "entities": {"person": "sarah", "date": "tuesday", "time": "4pm"}}
+{"text": "add to my todo finish project", "entities": {"task": "finish project"}}
+{"text": "hi", "entities": {}}
+{"text": "create task finish project", "entities": {"task": "finish project"}}
+{"text": "set a reminder to buy groceries tuesday", "entities": {"date": "tuesday", "task": "buy groceries"}}
+{"text": "remind me to finish project today", "entities": {"date": "today", "task": "finish project"}}
+{"text": "add to my todo send report", "entities": {"task": "send report"}}
+{"text": "remind me to prepare presentation tomorrow", "entities": {"date": "tomorrow", "task": "prepare presentation"}}
+{"text": "delete my meeting with sarah monday", "entities": {"person": "sarah", "date": "monday"}}
+{"text": "hello", "entities": {}}
+{"text": "hi", "entities": {}}
+{"text": "add to my todo buy groceries", "entities": {"task": "buy groceries"}}
+{"text": "what meetings do i have monday", "entities": {"date": "monday"}}
+{"text": "schedule meeting with david tomorrow at 9am", "entities": {"person": "david", "date": "tomorrow", "time": "9am"}}
+{"text": "book a meeting with david next week 4pm", "entities": {"person": "david", "date": "next week", "time": "4pm"}}
+{"text": "set meeting with john tomorrow at 6pm", "entities": {"person": "john", "date": "tomorrow", "time": "6pm"}}
+{"text": "good morning", "entities": {}}
+{"text": "do i have meetings monday", "entities": {"date": "monday"}}
+{"text": "show my schedule tuesday", "entities": {"date": "tuesday"}}
+{"text": "put buy groceries in my task list", "entities": {"task": "buy groceries"}}
+{"text": "do i have meetings today", "entities": {"date": "today"}}
+{"text": "set meeting with mike next week at 6pm", "entities": {"person": "mike", "date": "next week", "time": "6pm"}}
+{"text": "schedule meeting with mike next week at 4pm", "entities": {"person": "mike", "date": "next week", "time": "4pm"}}
+{"text": "what meetings do i have tomorrow", "entities": {"date": "tomorrow"}}
+{"text": "create task send report", "entities": {"task": "send report"}}
+{"text": "what meetings do i have monday", "entities": {"date": "monday"}}
+{"text": "add task prepare presentation", "entities": {"task": "prepare presentation"}}
+{"text": "cancel appointment with alex tuesday", "entities": {"person": "alex", "date": "tuesday"}}
+{"text": "cancel my meeting next week", "entities": {"date": "next week"}}
+{"text": "arrange meeting with alex tuesday 6pm", "entities": {"person": "alex", "date": "tuesday", "time": "6pm"}}
+{"text": "please remind me to send report tomorrow", "entities": {"date": "tomorrow", "task": "send report"}}
+{"text": "good morning", "entities": {}}
+{"text": "delete my meeting with john tomorrow", "entities": {"person": "john", "date": "tomorrow"}}
+{"text": "cancel appointment with emma tuesday", "entities": {"person": "emma", "date": "tuesday"}}
+{"text": "hello", "entities": {}}
+{"text": "show my schedule tuesday", "entities": {"date": "tuesday"}}
+{"text": "schedule meeting with sarah tuesday at 2pm", "entities": {"person": "sarah", "date": "tuesday", "time": "2pm"}}
+{"text": "put finish project in my task list", "entities": {"task": "finish project"}}
+{"text": "add to my todo call mom", "entities": {"task": "call mom"}}
+{"text": "cancel appointment with emma monday", "entities": {"person": "emma", "date": "monday"}}
+{"text": "hi", "entities": {}}
+{"text": "hello", "entities": {}}
+{"text": "schedule meeting with david today at 4pm", "entities": {"person": "david", "date": "today", "time": "4pm"}}
+{"text": "hi", "entities": {}}
+{"text": "cancel my meeting tomorrow", "entities": {"date": "tomorrow"}}
+{"text": "schedule meeting with alex today at 2pm", "entities": {"person": "alex", "date": "today", "time": "2pm"}}
+{"text": "show my schedule next week", "entities": {"date": "next week"}}
+{"text": "put send report in my task list", "entities": {"task": "send report"}}
+{"text": "set a reminder to pay electricity bill next week", "entities": {"date": "next week", "task": "pay electricity bill"}}
+{"text": "do i have meetings today", "entities": {"date": "today"}}
+{"text": "create task call mom", "entities": {"task": "call mom"}}
+{"text": "list events tuesday", "entities": {"date": "tuesday"}}
+{"text": "what meetings do i have monday", "entities": {"date": "monday"}}
+{"text": "add task finish project", "entities": {"task": "finish project"}}
+{"text": "list events next week", "entities": {"date": "next week"}}
+{"text": "good morning", "entities": {}}
+{"text": "good morning", "entities": {}}
+{"text": "schedule meeting with john next week at 9am", "entities": {"person": "john", "date": "next week", "time": "9am"}}
+{"text": "add to my todo call mom", "entities": {"task": "call mom"}}
+{"text": "arrange meeting with sarah next week 4pm", "entities": {"person": "sarah", "date": "next week", "time": "4pm"}}
+{"text": "do i have meetings today", "entities": {"date": "today"}}
+{"text": "please remind me to send report monday", "entities": {"date": "monday", "task": "send report"}}
+{"text": "book a meeting with david today 11am", "entities": {"person": "david", "date": "today", "time": "11am"}}
+{"text": "hi", "entities": {}}
+{"text": "remind me today to prepare presentation", "entities": {"date": "today", "task": "prepare presentation"}}
+{"text": "arrange meeting with john next week 11am", "entities": {"person": "john", "date": "next week", "time": "11am"}}
